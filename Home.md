@@ -4,7 +4,7 @@ This page describes how to specify input files. The following group names are us
 control file. 
 * [runtitle](https://github.com/EducationalTestingService/MIRT/wiki/runtitle)
 * [numberunits](https://github.com/EducationalTestingService/MIRT/wiki/numberunits)
-* files
+* [files](https://github.com/EducationalTestingService/MIRT/wiki/files)
 * units
 * dataspec
 * numberrecodes
