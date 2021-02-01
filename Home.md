@@ -5,7 +5,7 @@ control file.
 * [runtitle](https://github.com/EducationalTestingService/MIRT/wiki/runtitle)
 * [numberunits](https://github.com/EducationalTestingService/MIRT/wiki/numberunits)
 * [files](https://github.com/EducationalTestingService/MIRT/wiki/files)
-* units
+* [units](https://github.com/EducationalTestingService/MIRT/wiki/units)
 * dataspec
 * numberrecodes
 * recodetable
