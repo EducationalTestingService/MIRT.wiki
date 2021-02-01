@@ -1,0 +1,3 @@
+This variable is a character variable with length up to 80 characters. The default value, ’GPCM 2PL Model with Normal Latent Distribution’, corresponds to the default analysis. In listening.txt, ’Listening Test:2PL Model’ is the value of title in the runtitle group. Were no entry specified for title, then the default title would be used.
+
+Because output is for files with comma-separated values (csv files), it is prudent to avoid commas, spaces, apostrophes, and quotation marks within the run title. This issue applies to all names used in the program; however, no error is reported if spaces are included.
