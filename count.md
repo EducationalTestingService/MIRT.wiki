@@ -1,0 +1,1 @@
+This variable is an integer from 1 to 90. The default value is 1. It specifies the number of files employed for program output. In listening.txt, the default value is used, for no value is specified for count. In contrast, in listening1.txt, count is 9, for 9 separate output files are specified.
