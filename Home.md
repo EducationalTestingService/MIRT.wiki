@@ -1,6 +1,6 @@
 Welcome to the MIRT wiki.
 
-This page describes how to specify input files. The referenced examples can be found in.
+These pages describe how to specify input files. The referenced examples can be found [here](https://github.com/EducationalTestingService/MIRT/tree/master/Examples).
 
 The following group names are used. They are arranged in the order they appear in the
 control file. 
