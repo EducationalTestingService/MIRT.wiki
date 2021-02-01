@@ -1,6 +1,8 @@
 Welcome to the MIRT wiki.
 
-This page describes how to specify input files. The following group names are used. They are arranged in the order they appear in the
+This page describes how to specify input files. The referenced examples can be found in.
+
+The following group names are used. They are arranged in the order they appear in the
 control file. 
 * [runtitle](https://github.com/EducationalTestingService/MIRT/wiki/runtitle)
 * [numberunits](https://github.com/EducationalTestingService/MIRT/wiki/numberunits)
