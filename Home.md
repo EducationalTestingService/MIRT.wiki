@@ -1,0 +1,56 @@
+Welcome to the MIRT wiki.
+
+This page describes how to specify input files. The following group names are used. They are arranged in order they appear in the
+control file. 
+* runtitle
+* numberunits
+* files
+* units
+* dataspec
+* numberrecodes
+* recodetable
+* numberdistrecodes
+* recodedisttable
+* paramspec
+* dimension
+* linearspec
+* quadsize
+* nquadperdim
+* griddata
+* quaddim
+* quadrature
+* allfactorspecs
+* factorspecs
+* allskillspecs
+* skillspecs
+* allitemspecs
+* itemspecs
+* catspecs
+* intspecs
+* slopespecs
+* predictorname
+* designparameters
+* designspecs
+* constraints
+* readgamma
+* inputinformation
+* printprogress
+* output
+* meanprintspecs
+* predictors
+* eapoutput
+* transformation
+* transcomp
+* polynomial
+* weightedsum
+* weightedsumdist
+* irfspecs
+* irfpoints
+* numberweights
+* readweight
+* scalecounts
+* scales
+* numberweightsdist
+* readweightdist
+* itemscores
+
