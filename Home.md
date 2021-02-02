@@ -29,7 +29,7 @@ There are 17 input groups that are necessary to run the program and 34 additiona
 * _catspecs_
 * _intspecs_
 * _slopespecs_
-* predictorname
+* [predictorname](https://github.com/EducationalTestingService/MIRT/wiki/predictorname)
 * designparameters
 * _designspecs_
 * _constraints_
