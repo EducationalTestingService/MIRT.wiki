@@ -1,6 +1,6 @@
 This namelist group specifies the basic parameters for the numerical algorithm for computation
 of maximum-likelihood estimates The following variable names are used:
-* maxit
+* [maxit](https://github.com/EducationalTestingService/MIRT/wiki/maxit)
 * maxita
 * nr
 * twostages
