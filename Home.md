@@ -24,7 +24,7 @@ There are 17 input groups that are necessary to run the program and 34 additiona
 * _factorspecs_
 * [allskillspecs](https://github.com/EducationalTestingService/MIRT/wiki/allskillspecs)
 * _skillspecs_
-* allitemspecs
+* [allitemspecs](https://github.com/EducationalTestingService/MIRT/wiki/allitemspecs)
 * _itemspecs_
 * _catspecs_
 * _intspecs_
