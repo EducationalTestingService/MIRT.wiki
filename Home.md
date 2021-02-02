@@ -1,8 +1,8 @@
-Welcome to the MIRT wiki.
+Welcome to the MIRT wiki. _This site is under construction, so not all elements are fully functional yet_.
 
 These pages describe how to specify control files. The referenced examples can be found [here](https://github.com/EducationalTestingService/MIRT/tree/master/Examples). The most basic example input file is [listening.txt](https://github.com/EducationalTestingService/MIRT/blob/master/Examples/listening.txt).
 
-The following group names are used. They are arranged in the order they appear in the
+The following input group names are used. They are arranged in the order they appear in the
 control file. The group names in italics are optional.
 * [runtitle](https://github.com/EducationalTestingService/MIRT/wiki/runtitle)
 * [numberunits](https://github.com/EducationalTestingService/MIRT/wiki/numberunits)
