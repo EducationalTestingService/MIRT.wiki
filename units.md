@@ -1,4 +1,4 @@
-This namelist group has the following variables to specify Fortran units associated with
+This input group has the following variables to specify Fortran units associated with
 specific portions of the output. For each variable, the default value is 10, the unit which
 corresponds to the name of the first output file. In listening.txt, this default value is used for all
 output; however, output is somewhat more complex in listening1.txt. The portions of the output
