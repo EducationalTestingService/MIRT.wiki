@@ -20,7 +20,7 @@ There are 17 input groups that are necessary to run the program and 34 additiona
 * _griddata_
 * _quaddim_
 * _quadrature_
-* allfactorspecs
+* [allfactorspecs](https://github.com/EducationalTestingService/MIRT/wiki/allfactorspecs)
 * _factorspecs_
 * allskillspecs
 * _skillspecs_
