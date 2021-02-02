@@ -35,7 +35,7 @@ There are 17 input groups that are necessary to run the program and 34 additiona
 * _constraints_
 * [readgamma](https://github.com/EducationalTestingService/MIRT/wiki/readgamma)
 * [inputinformation](https://github.com/EducationalTestingService/MIRT/wiki/inputinformation)
-* printprogress
+* [printprogress](https://github.com/EducationalTestingService/MIRT/wiki/printprogress)
 * output
 * _meanprintspecs_
 * _predictors_
