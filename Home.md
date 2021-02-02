@@ -12,7 +12,7 @@ There are 17 input groups that are necessary to run the program and 34 additiona
 * _recodetable_
 * _numberdistrecodes_
 * _recodedisttable_
-* paramspec
+* [paramspec](https://github.com/EducationalTestingService/MIRT/wiki/paramspec)
 * dimension
 * _linearspec_
 * quadsize
