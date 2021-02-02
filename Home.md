@@ -2,8 +2,7 @@ Welcome to the MIRT wiki. _This site is under construction, so not all elements 
 
 These pages describe how to specify control files. The referenced examples can be found [here](https://github.com/EducationalTestingService/MIRT/tree/master/Examples). The most basic example input file is [listening.txt](https://github.com/EducationalTestingService/MIRT/blob/master/Examples/listening.txt).
 
-The following input group names are used. They are arranged in the order they appear in the
-control file. The group names in italics are optional.
+There are 17 input groups that are necessary to run the program and 34 additional input groups that are optional. The following input group names are used. They are arranged in the order they appear in the control file. The input group names in italics are optional.
 * [runtitle](https://github.com/EducationalTestingService/MIRT/wiki/runtitle)
 * [numberunits](https://github.com/EducationalTestingService/MIRT/wiki/numberunits)
 * [files](https://github.com/EducationalTestingService/MIRT/wiki/files)
