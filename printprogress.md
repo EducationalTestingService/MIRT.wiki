@@ -1,5 +1,5 @@
 The input group printprogress specifies printing of iteration results. The group includes the following logical variables:
-* printprogstart
+* [printprogstart](https://github.com/EducationalTestingService/MIRT/wiki/printprogstart)
 * printprogstartstd
 * printprog
 * printprogstd
