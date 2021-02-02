@@ -1,0 +1,1 @@
+The dimension _K_ of the latent vectors <img src="https://render.githubusercontent.com/render/math?math=\boldsymbol{\theta}_i"> . The variable is an integer. Any read value less than 1 is changed to 1, and the default value is 1. Thus the default value is used in listening1.txt, but the value 4 is used in fourskill.txt.
