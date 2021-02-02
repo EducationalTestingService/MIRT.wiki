@@ -1,5 +1,5 @@
 Basic output specifications are provided by the input group _output_. The variables in the group are all logical variables in which a value .TRUE. implies printing the desired output and .FALSE. implies not printing. When requested, adjusted residuals are provided via a slight variation of a procedure developed for one-dimensional latent vectors (Haberman, 2009). Output files have comma-separated values. Examples appear in the discussion of units. The following variables are used:
-* printalpha
+* [printalpha](https://github.com/EducationalTestingService/MIRT/wiki/printalpha)
 * printbeta
 * printbetacov
 * printbetacov_complex
