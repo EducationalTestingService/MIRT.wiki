@@ -1,5 +1,5 @@
 This input group has the following variables:
-* [fileformat](https://github.com/EducationalTestingService/MIRT/wiki/fileformat)
+* [fileformat](https://github.com/EducationalTestingService/MIRT/wiki/fileformat-(dataspec))
 * filename
 * nexternal
 * nitems
