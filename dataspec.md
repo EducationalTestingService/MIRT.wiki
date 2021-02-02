@@ -1,5 +1,5 @@
 This namelist group has the following variables:
-* fileformat
+* [fileformat](https://github.com/EducationalTestingService/MIRT/wiki/fileformat)
 * filename
 * nexternal
 * nitems
