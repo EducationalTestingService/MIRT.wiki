@@ -3,7 +3,7 @@ specific portions of the output. For each variable, the default value is 10, the
 corresponds to the name of the first output file. In listening.txt, this default value is used for all
 output; however, output is somewhat more complex in listening1.txt. The portions of the output
 correspond to the following variables:
-* unitalpha
+* [unitalpha](https://github.com/EducationalTestingService/MIRT/wiki/unitalpha)
 * unitbeta
 * unitbetacov
 * unitbetacov complex
