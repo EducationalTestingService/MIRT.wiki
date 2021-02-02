@@ -1,2 +1,2 @@
-This group has the following variable:
+This input group has the following variable:
 * [title](https://github.com/EducationalTestingService/MIRT/wiki/title)
