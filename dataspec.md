@@ -1,4 +1,4 @@
-This namelist group has the following variables:
+This input group has the following variables:
 * [fileformat](https://github.com/EducationalTestingService/MIRT/wiki/fileformat)
 * filename
 * nexternal
