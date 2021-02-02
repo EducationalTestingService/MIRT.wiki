@@ -15,7 +15,7 @@ There are 17 input groups that are necessary to run the program and 34 additiona
 * [paramspec](https://github.com/EducationalTestingService/MIRT/wiki/paramspec)
 * [dimension](https://github.com/EducationalTestingService/MIRT/wiki/dimension)
 * _linearspec_
-* quadsize
+* [quadsize](https://github.com/EducationalTestingService/MIRT/wiki/quadsize)
 * _nquadperdim_
 * _griddata_
 * _quaddim_
