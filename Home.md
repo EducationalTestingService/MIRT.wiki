@@ -8,7 +8,7 @@ control file. The group names in italics are optional.
 * [numberunits](https://github.com/EducationalTestingService/MIRT/wiki/numberunits)
 * [files](https://github.com/EducationalTestingService/MIRT/wiki/files)
 * [units](https://github.com/EducationalTestingService/MIRT/wiki/units)
-* dataspec
+* [dataspec](https://github.com/EducationalTestingService/MIRT/wiki/dataspec)
 * _numberrecodes_
 * _recodetable_
 * _numberdistrecodes_
