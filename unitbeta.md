@@ -4,9 +4,11 @@ The unit used for a list which, for each integer _b_ from 1 to _B_ includes the 
 the square root of row _b_ and column _b_ of the estimated
 asymptotic covariance matrix
 
-![formula]<img src="https://render.githubusercontent.com/render/math?math=\widehat{\Cov}(\hat{\boldsymbol{\beta}})=
+![\begin{equation*}
+\widehat{\Cov}(\hat{\boldsymbol{\beta}})=
 \mathbf{T}[-\nabla^2\ell_V(\hat{\boldsymbol{\gamma}})]^{-1}[-\nabla^2\ell(\hat{\boldsymbol{\gamma}})]
-[-\nabla^2\ell_V(\hat{\boldsymbol{\gamma}})]^{-1}\mathbf{T}'">
+[-\nabla^2\ell_V(\hat{\boldsymbol{\gamma}})]^{-1}\mathbf{T}'
+\end{equation*}](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Bequation%2A%7D%0A%5Cwidehat%7B%5CCov%7D%28%5Chat%7B%5Cboldsymbol%7B%5Cbeta%7D%7D%29%3D%0A%5Cmathbf%7BT%7D%5B-%5Cnabla%5E2%5Cell_V%28%5Chat%7B%5Cboldsymbol%7B%5Cgamma%7D%7D%29%5D%5E%7B-1%7D%5B-%5Cnabla%5E2%5Cell%28%5Chat%7B%5Cboldsymbol%7B%5Cgamma%7D%7D%29%5D%0A%5B-%5Cnabla%5E2%5Cell_V%28%5Chat%7B%5Cboldsymbol%7B%5Cgamma%7D%7D%29%5D%5E%7B-1%7D%5Cmathbf%7BT%7D%27%0A%5Cend%7Bequation%2A%7D)
 
 of <img src="https://render.githubusercontent.com/render/math?math=\hat{\boldsymbol{\beta}}">, the estimated asymptotic standard
 deviation <img src="https://render.githubusercontent.com/render/math?math=\hat{\sigma}_L(\hat{\beta}_b)"> of <img src="https://render.githubusercontent.com/render/math?math=\hat{\beta}_b">
