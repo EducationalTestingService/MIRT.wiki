@@ -4,20 +4,20 @@ corresponds to the name of the first output file. In listening.txt, this default
 output; however, output is somewhat more complex in listening1.txt. The portions of the output
 correspond to the following variables:
 * [unitalpha](https://github.com/EducationalTestingService/MIRT/wiki/unitalpha)
-* unitbeta
-* unitbetacov
-* unitbetacov complex
-* unitbetacov louis
-* unitbetacov sandwich
-* uniteap
-* uniteapscale
-* uniteapskill
-* uniteaptrans
-* uniteapwt
-* unitfreq
-* unitgrad
-* unitguess
-* unitinfo
+* [unitbeta](https://github.com/EducationalTestingService/MIRT/wiki/unitbeta)
+* [unitbetacov](https://github.com/EducationalTestingService/MIRT/wiki/unitbetacov)
+* [unitbetacov_complex](https://github.com/EducationalTestingService/MIRT/wiki/unitbetacov_complex)
+* [unitbetacov_louis](https://github.com/EducationalTestingService/MIRT/wiki/unitbetacov_louis)
+* [unitbetacov_sandwich](https://github.com/EducationalTestingService/MIRT/wiki/unitbetacov_sandwich)
+* [uniteap](https://github.com/EducationalTestingService/MIRT/wiki/uniteap)
+* [uniteapscale](https://github.com/EducationalTestingService/MIRT/wiki/uniteapscale)
+* [uniteapskill](https://github.com/EducationalTestingService/MIRT/wiki/uniteapskill)
+* [uniteaptrans](https://github.com/EducationalTestingService/MIRT/wiki/uniteaptrans)
+* [uniteapwt](https://github.com/EducationalTestingService/MIRT/wiki/uniteapwt)
+* [unitfreq](https://github.com/EducationalTestingService/MIRT/wiki/unitfreq)
+* [unitgrad](https://github.com/EducationalTestingService/MIRT/wiki/unitgrad)
+* [unitguess](https://github.com/EducationalTestingService/MIRT/wiki/unitguess)
+* [unitinfo](https://github.com/EducationalTestingService/MIRT/wiki/unitinfo)
 * unitinfodist
 * unitirf
 * unititeration
