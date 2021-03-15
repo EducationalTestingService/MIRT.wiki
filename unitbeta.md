@@ -4,7 +4,7 @@ The unit used for a list which, for each integer _b_ from 1 to _B_ includes the 
 the square root of row _b_ and column _b_ of the estimated
 asymptotic covariance matrix
 
-<img src="https://render.githubusercontent.com/render/math?math=\widehat{\Cov}(\hat{\boldsymbol{\beta}})=
+![formula]<img src="https://render.githubusercontent.com/render/math?math=\widehat{\Cov}(\hat{\boldsymbol{\beta}})=
 \mathbf{T}[-\nabla^2\ell_V(\hat{\boldsymbol{\gamma}})]^{-1}[-\nabla^2\ell(\hat{\boldsymbol{\gamma}})]
 [-\nabla^2\ell_V(\hat{\boldsymbol{\gamma}})]^{-1}\mathbf{T}'">
 
