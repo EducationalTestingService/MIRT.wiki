@@ -1,0 +1,2 @@
+The unit for the estimated asymptotic covariance matrix
+<img src="https://render.githubusercontent.com/render/math?math=\widehat{\Cov}(\hat{\boldsymbol{\beta}})">.  In listening9.txt, unitbetacov is 12, and the corresponding file is listeningbetacov.csv.
